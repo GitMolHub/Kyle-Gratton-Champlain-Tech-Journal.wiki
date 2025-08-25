@@ -1,8 +1,6 @@
 # Introduction
 On this page, I'll be showing how I set up a virtual environment for my SYS-255 class as part of my first assignment.
 
-***
-
 ### Deliverables for this lab include:
 * A screenshot showing a successful ping from router from my firewall VM to champlain.edu.
 * A screenshot showing that I successfully configured my Windows workstation VM using the whoami, hostname, ping, and ipconfig commands.
