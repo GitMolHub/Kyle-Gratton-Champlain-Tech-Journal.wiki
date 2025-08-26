@@ -1,1 +1,7 @@
-Welcome to the Kyle-Gratton-Champlain-Tech-Journal wiki! Took me way too long to make a repo where I had the option to make a wiki page in the first place (user error), but I made it! Here, you'll find documentation regarding assignments that I complete for Champlain College.
+# Kyle's Tech Journal
+## Course Journal
+* [[SYS-255-01 FA25]]
+
+***
+
+# Topics
