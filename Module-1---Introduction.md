@@ -1,5 +1,0 @@
-# Notes
-
-***
-
-# Labs and Assignments
