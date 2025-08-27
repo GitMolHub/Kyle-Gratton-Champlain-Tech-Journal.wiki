@@ -1,0 +1,1 @@
+pfSense is a free and Open Source firewall operating system, based on FreeBSD with a custom kernel and third party free software. The pfSense project has claimed to have replaced various commercial firewalls, according to their [Getting Started page](https://www.pfsense.org/getting-started/).
