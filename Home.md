@@ -1,6 +1,7 @@
 # Kyle's Tech Journal
 ## Course Journal
 * [[NET-150 FA25]]
+* [[SEC-250 FA25]]
 * [[SYS-255 FA25]]
 
 ***
