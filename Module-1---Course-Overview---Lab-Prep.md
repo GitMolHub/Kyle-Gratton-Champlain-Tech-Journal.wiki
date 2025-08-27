@@ -1,1 +1,1 @@
-* [[8/25/25 Lab 01 - Environment Setup]]
+* [[Lab 01 - Environment Setup]]
