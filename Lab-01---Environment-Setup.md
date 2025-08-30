@@ -19,4 +19,4 @@ While I was running different commands to verify my workstation's connection to 
 
 <img width="530" height="880" alt="Screenshot 2025-08-25 200150" src="https://github.com/user-attachments/assets/4f7e5a76-0136-4330-9c80-64c0efa7b1b5" />
 
-* I did notice afterwards that the output shows me my hostname 3 diffferent times (from the "whoami" command, the "hostname" command, and the "ipconfig /all" command). I could reduce this by either removing the "hostname" command or opting for just "ipconfig" so it doesn't include extra information like the hostname.
+* I did notice afterwards that the output shows me my workstation's hostname 3 diffferent times (from the "whoami" command, the "hostname" command, and the "ipconfig /all" command). I could reduce this by either removing the "hostname" command or opting for just "ipconfig" so it doesn't include extra information like the hostname.
