@@ -30,4 +30,4 @@
     * [[Module 13: Remote Access Assignment]]
     * [[Module 14: Controls]]
 * [[SYS-255 FA25]]
-    * [[Module 1 - Course Overview + Lab Prep]]
+    * [[Module 1: Course Overview + Lab Prep]]
