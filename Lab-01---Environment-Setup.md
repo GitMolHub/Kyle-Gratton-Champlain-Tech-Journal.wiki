@@ -7,7 +7,7 @@ One problem I ran into was while my Windows workstation was able to supposedly c
 
 and...
 
-* I went through the normal setup whoever's firewall was on the WAN and potentially locked them out of it before I went and reset the web configurator after realizing what I did. (whoops!)
+* I went through the normal setup whoever's firewall that was on the WAN and potentially locked them out of it before I went and reset the web configuration after realizing what I did. (whoops!)
 
 After fixing my issue by rerouting my workstation through my own LAN, I was able to connect to my _own_ firewall - yes I double and triple checked - through my browser, I was able to finish my lab.
 
@@ -19,4 +19,6 @@ While I was running different commands to verify my workstation's connection to 
 
 <img width="530" height="880" alt="Screenshot 2025-08-25 200150" src="https://github.com/user-attachments/assets/4f7e5a76-0136-4330-9c80-64c0efa7b1b5" />
 
-* I did notice afterwards that the output shows me my workstation's hostname 3 diffferent times (from the "whoami" command, the "hostname" command, and the "ipconfig /all" command). I could reduce this by either removing the "hostname" command or opting for just "ipconfig" so it doesn't include extra information like the hostname.
+* I did notice afterwards that the output shows me my workstation's hostname 3 different times (from the "whoami" command, the "hostname" command, and the "ipconfig /all" command). I could reduce this by either removing the "hostname" command or opting for just "ipconfig" so it doesn't include extra information like the hostname.
+
+Since this course is supposed to cover scripting, maybe it'll be good to know when you want to run multiple commands without making a Batch script.
