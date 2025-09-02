@@ -15,7 +15,7 @@ Another thing I noticed is that by setting up the DNS server on the AD VM, my DN
 * This screenshot shows what I was talking about with the new DNS address.
 
 >[!NOTE]
->[I did find out that trying to access my network adapters from the settings app throws up this error, but navigating to it from Control Panel works just fine. Maybe this has to do with being the Domain Admin instead of the local admin, but it's something worth noting.]
+>I did find out that trying to access my network adapters from the settings app throws up this error, but navigating to it from Control Panel works just fine. Maybe this has to do with being the Domain Admin instead of the local admin, but it's something worth noting.
 <img width="1026" height="841" alt="image" src="https://github.com/user-attachments/assets/71b7d663-b9e9-40b8-a588-c52b14d3ab49" />
 
 * This is the error I ran into, I already mentioned the workaround above in the note.
