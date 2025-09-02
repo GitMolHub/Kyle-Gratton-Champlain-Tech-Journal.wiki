@@ -31,3 +31,4 @@
     * [[Module 14: Controls]]
 * [[SYS-255 FA25]]
     * [[Module 1: Course Overview + Lab Prep]]
+    * [[Module 2: DNS and the ADDS Role]]
