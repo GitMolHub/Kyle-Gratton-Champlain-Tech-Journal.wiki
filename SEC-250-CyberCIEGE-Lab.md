@@ -29,6 +29,8 @@ In this lab, I will be using CyberCIEGE to simulate real-world scenarios that hi
 <img width="341" height="94" alt="image" src="https://github.com/user-attachments/assets/22ee031d-b7ba-4733-8d07-582fdfe1eb89" />
 
 * It also looks like I can pause this game to have time to make adjustments to my office without having to worry about something going wrong as quickly.
+>[!NOTE]
+>Turns out it pauses when you're not on the office tab as well.
 
 <img width="1028" height="794" alt="image" src="https://github.com/user-attachments/assets/39bae0f3-03fe-4914-805e-9513c58845e2" />
 
@@ -114,7 +116,7 @@ According to the lab, this scenario focuses on defense in depth.
 
 ## Responses to guiding questions
 * Which access policies were most effective in balancing confidentiality and usability?
-    * 
+    * I think setting up the DMZ 
 * Did enforcing stricter policies cause productivity or satisfaction issues?
     * 
 * How does this scenario connect to the principle of least privilege in real organizations?
@@ -125,3 +127,15 @@ According to the lab, this scenario focuses on defense in depth.
 <img width="1028" height="786" alt="image" src="https://github.com/user-attachments/assets/d925fe12-fb48-4c02-b787-ddd2fe3dc684" />
 
 * That took too long to figure out, but I finally got a DMZ set up to keep people from accessing the internal network's email server.
+
+<img width="1241" height="985" alt="image" src="https://github.com/user-attachments/assets/9b03923e-0494-4450-8f85-05ac42e7e0f7" />
+
+* I also found this helpful CyberCIEGE Encyclopedia by pressing F1.
+
+<img width="1041" height="885" alt="image" src="https://github.com/user-attachments/assets/f55396ec-e1cb-43db-9939-e592a93771a9" />
+
+* I took the same logic with the proxy email server to add a public-facing webserver on the DMZ network.
+
+<img width="1028" height="794" alt="image" src="https://github.com/user-attachments/assets/f3434b41-d3a7-4fbb-97ca-9e6f109b8c12" />
+
+* I guess the scenario was supposed to be about setting up a DMZ to balance confidentiality and productivity.
