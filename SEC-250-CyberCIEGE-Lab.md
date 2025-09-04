@@ -116,11 +116,11 @@ According to the lab, this scenario focuses on defense in depth.
 
 ## Responses to guiding questions
 * Which access policies were most effective in balancing confidentiality and usability?
-    * I think setting up the DMZ 
+    * I think setting up the DMZ was the most effective because it gave access to public resources without risking the confidentiality of internal resources.
 * Did enforcing stricter policies cause productivity or satisfaction issues?
-    * 
+    * Enforcing stricter policies caused issues for both when I was trying to set it up because I kept accidentally restricting someone from accessing a resource they needed to do their job until I reconfigured it right. Watching them slap their workstation and tell me what the problem was kind of funny, but I know that end users aren't always going to be this useful in troubleshooting.
 * How does this scenario connect to the principle of least privilege in real organizations?
-    * 
+    * This scenario definitely covers the balance we as professionals will have to make to ensure productivity and security for our clients when we're trying to harden our infrastructure.
 
 ## Notes
 
