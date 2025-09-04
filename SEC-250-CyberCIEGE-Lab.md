@@ -96,12 +96,32 @@ According to the lab, this scenario focuses on defense in depth.
 * What risks did unpatched systems create in this scenario?
     * The unpatched systems made it really easy to exploit vulnerabilities on the web server on the site.
 * How did your patching strategy affect user satisfaction?
-    * 
+    * Users started complaining about how they needed patches and updates, but after putting them through end user training they understood.
 * What real-world lessons about patch management can you take from this scenario?
-    * 
+    * Most users might need to be taught why they need to update their systems regularly. It's also a good idea to test updates and patches before deploying them to production hardware to make sure that your infrastructure is running smoothly.
 
 ## Notes
 
 <img width="409" height="379" alt="image" src="https://github.com/user-attachments/assets/8243ca45-1cc8-40b0-9780-a058d3e26fa9" />
 
-* I feel like this wont be as easy as patching, will it?
+* I feel like this won't be as easy as patching, will it?
+
+<img width="1028" height="786" alt="image" src="https://github.com/user-attachments/assets/393ba5de-dbe1-4109-90a4-5f7948a217a7" />
+
+* That wasn't as bad as I thought, though I have a feeling it will take more than a little extra training to make sure end users regularly update.
+
+# Part 5: PCA Scenario
+
+## Responses to guiding questions
+* Which access policies were most effective in balancing confidentiality and usability?
+    * 
+* Did enforcing stricter policies cause productivity or satisfaction issues?
+    * 
+* How does this scenario connect to the principle of least privilege in real organizations?
+    * 
+
+## Notes
+
+<img width="1028" height="786" alt="image" src="https://github.com/user-attachments/assets/d925fe12-fb48-4c02-b787-ddd2fe3dc684" />
+
+* That took too long to figure out, but I finally got a DMZ set up to keep people from accessing the internal network's email server.
