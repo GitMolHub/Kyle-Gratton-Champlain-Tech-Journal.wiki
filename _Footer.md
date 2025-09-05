@@ -1,1 +1,0 @@
-hmm, shrimp on sale at this hour? how convienient.
