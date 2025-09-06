@@ -16,4 +16,4 @@ https://github.com/user-attachments/assets/a516cc5e-b50d-4dfc-927d-24e73155ccfd
 
 https://github.com/user-attachments/assets/d9dc7685-82ab-4214-aa1b-25ab192cdd1c
 
-* To access the command line on a PC in packet tracer, you select the machine you want to use, go to the desktop tab, than select either terminal or command prompt.
+* To access the command line on a PC in packet tracer, you select the machine you want to use, go to the desktop tab, then select either terminal or command prompt.
