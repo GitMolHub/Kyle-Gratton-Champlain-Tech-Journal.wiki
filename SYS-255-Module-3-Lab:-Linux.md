@@ -20,3 +20,18 @@ During this lab, there were a few new commands that I couldn't remember off the 
 
 * man
     * I was already familiar with this command, since I use it to get more reliable and relevant information on a command, since it's stored offline on your Linux install. It's a more in-depth version of the --help/-h flag on commands, and sometimes the man page will show example usages of the command you're looking into, which is super useful IMO.
+
+# NetworkManager
+NetworkManager is the networking configuration utility I used in this VM to configure its IP configuration. You can access it from the CLI by typing `nmtui` and pressing ENTER
+
+<img width="1282" height="873" alt="image" src="https://github.com/user-attachments/assets/694d0221-54b4-46be-adbf-8cff4e3503b7" />
+
+From this screen, you can either edit network connections, activate them, set your system's hostname, or manage wireless radios on your system. To set up my VM's IP address, I selected "edit a connection".
+
+<img width="1282" height="873" alt="image" src="https://github.com/user-attachments/assets/7886b119-0928-4d60-884f-e27fee217126" />
+
+From there, I selected ens18, which is my Ethernet adapter...
+
+<img width="1282" height="873" alt="image" src="https://github.com/user-attachments/assets/60340101-1d3c-40bb-9e4b-38992f13b5da" />
+
+... and used these settings. The gateway address is my firewall VM that's being used as my network's gateway, and my DNS server is the Active Directory server that's also being used for DNS. I haven't confirmed this for myself, but I'm pretty sure that from [this askubuntu forum](https://askubuntu.com/a/584059), the search domain (kyle.local) is what's appended when I only use a device's hostname, making it easier to find devices within my domain or network.
