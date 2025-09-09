@@ -22,7 +22,7 @@ During this lab, there were a few new commands that I couldn't remember off the 
     * I was already familiar with this command, since I use it to get more reliable and relevant information on a command, since it's stored offline on your Linux install. It's a more in-depth version of the --help/-h flag on commands, and sometimes the man page will show example usages of the command you're looking into, which is super useful IMO.
 
 # NetworkManager
-NetworkManager is the networking configuration utility I used in this VM to configure its IP configuration. You can access it from the CLI by typing `nmtui` and pressing ENTER
+NetworkManager is the networking configuration utility I used in this VM to manage its IP configuration. You can access it from the CLI by typing `nmtui` and pressing ENTER
 
 <img width="1282" height="873" alt="image" src="https://github.com/user-attachments/assets/694d0221-54b4-46be-adbf-8cff4e3503b7" />
 
