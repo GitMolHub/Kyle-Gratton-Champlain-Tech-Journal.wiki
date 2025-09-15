@@ -33,3 +33,4 @@
     * [[Module 1: Course Overview + Lab Prep]]
     * [[Module 2: DNS and the ADDS Role]]
     * [[Module 3: Linux]]
+    * [[Module 4: DHCP]]
