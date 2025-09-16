@@ -11,3 +11,7 @@ Once a device receives a new IP address through DHCP, it lets the DNS server kno
 <img width="1217" height="130" alt="image" src="https://github.com/user-attachments/assets/61114672-b3a4-4850-99f1-804b5369c74d" />
 * The two marked packets (in the darker color) show the DNS record update between the workstation (10.0.5.101) and the DNS server (10.0.5.5). The response packet confirms that the change went through with no errors.
 
+# DHCP Release
+DHCP release lets devices release their configuration from the DHCP server before the lease expires. This is usually done after changes to the DHCP server were made so devices can recieve the new update.
+<img width="962" height="593" alt="image" src="https://github.com/user-attachments/assets/ad251e12-dda9-4acf-a5c7-b2eac6f8705b" />
+* This is what the release packet looks like. The packet is sent from the client to the server so it knows about the release, making the IP address available to other devices on the network.
