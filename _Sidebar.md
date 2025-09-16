@@ -15,7 +15,6 @@
     * [[Module 14: Network Troubleshooting]]
     * [[Final Exam Prep]]
 * [[SEC-250 FA25]]
-    * [[Module 1: Introduction]]
     * [[Module 2: Key Concepts and Principles]]
     * [[Module 3: Access Controls]]
     * [[Module 4: Software Security]]
