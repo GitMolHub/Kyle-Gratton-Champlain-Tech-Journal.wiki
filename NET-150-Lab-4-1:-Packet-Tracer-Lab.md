@@ -10,6 +10,8 @@ After connecting each PC to a port on the switch, I opened the switch's CLI to l
 | 0060.70b7.2649 | Fa0/12 |
 | 00d0.5888.5706 | Fa0/13 |
 
+* The command I used on the switch was `show mac-address-table`
+
 I also gave each computer the following IP addresses:
 
 | PC | IP Address |
