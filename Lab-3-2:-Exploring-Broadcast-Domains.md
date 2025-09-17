@@ -12,4 +12,4 @@ In this lab, we used [[Wireshark]] to capture ICMP ping traffic to observe broad
 
 * Ping to Google DNS
 
-The reason this happens is that Google isn't a part of my LAN. When traffic needs to leave the network, it goes through the default gateway. When the reply comes back. My default gateway looks at the MAC address it needs to go to and sends it to the device. 
+The reason this happens is that Google isn't a part of my LAN. When traffic needs to leave the network, it goes through the default gateway. When the reply comes back. My default gateway looks at the MAC address it needs to go to and sends it to the device, which is what Wireshark sees.
