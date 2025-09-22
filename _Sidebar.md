@@ -33,3 +33,5 @@
     * [[Module 2: DNS and the ADDS Role]]
     * [[Module 3: Linux]]
     * [[Module 4: DHCP]]
+    * [[Module 5: ADDS]]
+    * [[SYS‐255 Assessment 1 Prep]]
