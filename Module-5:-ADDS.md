@@ -1,3 +1,0 @@
-# Notes
-
-# Labs and Assignments
