@@ -45,7 +45,9 @@ For the network we configured, the firewall's IP address was 10.0.5.2, so to ent
 * Select "Active Directory Domain Services > Add Features". Pick "Active Directory Domain Services"
 
 ## Promotion
-There should be a link to promote the server to the Domain Controller.
+There should be a link to promote the server to the Domain Controller. Part of doing that is creating a forest, which I will name kyle.local.
+
+You'll also have to set a DSRM password for recovery purposes.
 
 # DHCP Server (Rocky Linux)
 ## nmtui
@@ -70,5 +72,9 @@ All you have to edit is `/etc/dhcp/dhcpd.conf`. Don't forget to make a backup of
 Once you're done, start the service with `sudo systemctl enable --now dhcpd`
 
 # Workstation
+I think if I did this in the right order, I should be able to just connect my PC to the LAN and add it to the domain. Should test this first.
+
+NVM I guess I can't since I can't access my BlankState snapshot since I did another snapshot. If it doesn't work, I'm sure I'll have plenty of time to troubleshoot.
 
 # ADDS
+Oh yeah this is a thing. Just create OUs for users, computers, and groups (Within a new "SYS-255" OU) and put the things in the right OUs, like the workstation into the computers folder.
