@@ -32,9 +32,17 @@ For the next part of this lab, I have to make a folder in my C: drive called "Cy
 
 Jack B has read and write access to the folder...
 
-<img width="365" height="485" alt="image" src="https://github.com/user-attachments/assets/a86d5879-13de-4268-bb10-69ab2b333da3" />
+<img width="359" height="450" alt="image" src="https://github.com/user-attachments/assets/064d7f59-bd93-4ad2-8a4b-9306fd189c35" />
 
-... and Joseph D only has read access to the folder.
+... and Joseph D only has read access to the folder. I had to explicitly deny write permissions, otherwise Windows _implies_ that he has write permissions.
 
 >[!NOTE]
->At this point, we should've been able to have my neighbors connect to the PC through RDP, but because of IP conflicts on our network, we could not get this to work. My professor said I can submit what I have here until this issue gets resolved.
+>At this point, only Jack and I were able to finish this lab on our own time, so I'll just sign in as Joseph to show that he can't change the file.
+
+<img width="1274" height="958" alt="image" src="https://github.com/user-attachments/assets/772b2012-8976-4a7d-9779-d2c7f7216920" />
+
+* This shows that Jack Bemis was able to change the file while signed in with MS-RDP.
+
+<img width="1280" height="1392" alt="image" src="https://github.com/user-attachments/assets/63b84570-b65c-495c-aed8-b61c4ebd4c65" />
+
+* However, when signed in under Joseph's account, you can see that he can't make changes to the file because he doesn't have the permissions to do so.
