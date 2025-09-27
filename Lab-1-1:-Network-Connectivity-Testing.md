@@ -2,6 +2,7 @@
 
 The goal of this lab is to test network connectivity using command line tools like ping, tracert, and nslookup.
 
+# Commands
 <img width="565" height="500" alt="image" src="https://github.com/user-attachments/assets/1df250d0-0f21-4672-bd0e-48f6dc82f0a4" />
 
 * ping sends out an ICMP packet to a server and waits for details about a response from the server.
