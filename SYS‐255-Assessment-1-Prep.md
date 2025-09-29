@@ -1,7 +1,7 @@
 # Introduction
 This page is dedicated to preparation for my first hands-on assessment for SYS-255, where we'll be taking everything we learned over the past 5 weeks and attempt to make our own [[Proxmox]] network in 4 hours (yay...)
 
-If I formatted this right, I should be able to just go down the list and have everything work the first-ish time.
+If I formatted this right, I should be able to just go down this page and have everything work the first-ish time.
 
 # Network Diagram
 ![SYS-255 Network Diagram](https://github.com/user-attachments/assets/33a3690c-8ff1-4cfd-9643-f71216a1b77a)
