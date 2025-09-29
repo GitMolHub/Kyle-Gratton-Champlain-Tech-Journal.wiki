@@ -51,6 +51,16 @@ There should be a link to promote the server to the Domain Controller. Part of d
 
 You'll also have to set a DSRM password for recovery purposes.
 
+## DNS Manager
+I think you can start by adding the Reverse Lookup Zone for your network so you can add Forward Lookup entries for your firewall, DHCP, and AD.
+
+## Create Named Domain Users
+1. Find "AD DS" on the left side of Server Manager.
+2. Go to "Active Directory Users and Computers".
+3. Add a new user under your domain's "User" folder named "kyle.gratton-adm" and create a password for them.
+4. Add the new user to the "Domain Admins" group.
+5. Repeat steps 1-4 to add another user named "kyle.gratton". Do not add them to "Domain Admins" group.
+
 # DHCP Server (Rocky Linux)
 ## nmtui
 This is the network manager I used to manually set a network configuration on my network. I used the following settings:
@@ -72,6 +82,9 @@ All you have to edit is `/etc/dhcp/dhcpd.conf`. Don't forget to make a backup of
 * This is what my config file looked like. Note that the lease time options are in seconds, not minutes.
 
 Once you're done, start the service with `sudo systemctl enable --now dhcpd`
+
+## Firewall
+Can't believe I almost forgot about this. You have to allow DHCP traffic in the DHCP sevrer's firewall configuration using `firewall-cmd --add-service=dhcp --permanent` then reloading your firewall using `firewall-cmd --reload`
 
 # Workstation
 I think if I did this in the right order, I should be able to just connect my PC to the LAN and add it to the domain. Should test this first.
