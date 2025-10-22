@@ -7,4 +7,6 @@ According to [this handy .pdf i found](https://www.cisco.com/c/en/us/td/docs/rou
     * <prefix> is the IP for the destination.
     * <mask> is the subnet mask in dotted decimal format.
     * <ip-address> is the IP address of the next hop to reach <prefix>
-    * [metric-value] is the metric of the route. Valid range is from 1-255, with the default value being 6 when left blank.
+    * [metric-value] is the metric of the route. The valid range is from 1-255, with the default value being 6 when left blank.
+# Static Routing on Edge Routers
+These commands work when routing on edge routers to route between different networks. Just made sure the <ip-address> is for the next hop, even if the next hop goes to a router that'll pass it on to another router.
