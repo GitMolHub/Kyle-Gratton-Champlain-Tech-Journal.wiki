@@ -6,7 +6,6 @@
     * [[Module 5: Principles of Routed Networks]]
     * [[Module 6: IP Addressing]]
     * [[Module 7: Basic Subnetting]]
-    * [[Module 8: TraceRoute and Mid-Term]]
     * [[Module 9: Static Routing]]
     * [[Module 10: Dynamic Routing]]
     * [[Module 11: VLANs]]
