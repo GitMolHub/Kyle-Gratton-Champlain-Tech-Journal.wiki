@@ -22,7 +22,7 @@ From the CLI, enter these lines:
 
 `interface <INTERFACE>`
 
-`switchport access <VLAN #>`
+`switchport access vlan <VLAN #>`
 
 # Configuring an Interface as Trunk Port
 From the CLI, enter the following:
