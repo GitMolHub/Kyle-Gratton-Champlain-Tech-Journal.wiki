@@ -19,6 +19,8 @@
     * [[Module 3: Linux]]
     * [[Module 4: DHCP]]
     * [[SYS‐255 Assessment 1 Prep]]
+    * [[Module 7: Server Core and File Services]]
+    * [[Module 8: Web Server]]
 * [[NET-215 SP26]]
     * [[Week 1: Course Introduction]]
     * [[Week 2: OSI and TCP/IP Models]]
