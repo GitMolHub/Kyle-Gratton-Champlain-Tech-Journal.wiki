@@ -16,5 +16,6 @@ Thinking back to how I've broken into my own Windows PC after getting locked out
 * Screenshot of me going into DiskPart on my recovery environment. I found that the recovery environment doesn't show any disks or volumes, which means that the C drive is inaccessible to me. This means I cannot access the System32 folder where the Ease of Access and CMD executables are in order to switch them around, making it impossible to add another local administrator account.
 
 ## Source
-
+https://mytekrescue.com/how-to-reset-the-password-on-almost-any-windows-computer/
+* This was the resource I used when I needed to regain access to my own PC when I got locked out. I did need to do a few extra steps and change some of the commands around, which included assigning a letter to my C drive volume and correctly specifying the location of utilman.exe and cmd.exe.
 
