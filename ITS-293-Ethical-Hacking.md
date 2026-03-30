@@ -91,3 +91,42 @@ Thinking back to how I've broken into my own Windows PC after getting locked out
 https://mytekrescue.com/how-to-reset-the-password-on-almost-any-windows-computer/
 * This was the resource I used when I needed to regain access to my own PC when I got locked out. I did need to do a few extra steps and change some of the commands around, which included assigning a letter to my C drive volume and correctly specifying the location of utilman.exe and cmd.exe.
 
+# Linux
+This one is going to be my favorite because I actually have no legitimate access to my Rocky Linux VM since another team was still working on getting it set up for me. I'm going to use the [video](https://www.youtube.com/watch?v=IasV2gigZUc) my manager gave us and try to gain access to my Rocky Linux VM.
+
+## Gathering Information
+According to the video description, I need access to my GRUB menu. I need to see if I can do that on my VM.
+
+<img width="1279" height="709" alt="image" src="https://github.com/user-attachments/assets/54e5b77e-ff4a-44cc-b3a5-2b24ed1698db" />
+
+* Okay, that was too easy. All I needed to do was interrupt the automatic boot process by pressing the arrow keys so it didn't move on to booting rocky.
+
+## Exploiting My Rocky VM
+> [!NOTE]
+> Once again, this exploit infers you have physical access to the machine, and can tamper with GRUB entries using a keyboard.
+
+<img width="1280" height="709" alt="image" src="https://github.com/user-attachments/assets/27faa1fc-0067-4499-933f-5840e192ac23" />
+
+* Screenshot of me editing the GRUB entry for my Rocky Linux VM. Making the changes to this entry (which have been highlighted) include changing "ro" to "rw" and adding "init=/bin/bash" to the entry.
+    * Using "rw" mounts the root device with read-write permissions on boot.
+    * Using "init=/bin/bash" starts up a bash session once the system boots.
+
+<img width="1282" height="714" alt="image" src="https://github.com/user-attachments/assets/5bbba880-39a1-446f-81ca-fdb7a8a72de0" />
+
+* Screenshot of the commands I used once I booted into a new bash session, with the commands highlighted in the red box.
+    * "mount -n -o remount,rw /" remounted the root partition so I can continue with the rest of the commands.
+    * "ls home" checked the /home directory for any users on the system. This is where I found the "champuser" account.
+    * "passwd champuser" is how I changed the password for "champuser" to something I can remember.
+    * "sync" syncs cache data to permanent system memory to save the new password we made for "champuser".
+    * "reboot -f" reboots the system, though this command didn't work on my Rocky VM, so I just did a hard reset using the Proxmox power controls.
+
+## Sources
+https://www.youtube.com/watch?v=IasV2gigZUc
+* Here's the video we were given by my manager.
+
+https://wiki.archlinux.org/title/Kernel_parameters#Parameter_list
+* Here's where I was able to research the GRUB parameters I changed in the GRUB menu.
+
+https://phoenixnap.com/kb/linux-sync
+* Here's where I learned what the "sync" command does.
+
