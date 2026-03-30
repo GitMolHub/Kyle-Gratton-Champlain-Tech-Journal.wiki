@@ -15,6 +15,78 @@ Thinking back to how I've broken into my own Windows PC after getting locked out
 
 * Screenshot of me going into DiskPart on my recovery environment. I found that the recovery environment doesn't show any disks or volumes, which means that the C drive is inaccessible to me. This means I cannot access the System32 folder where the Ease of Access and CMD executables are in order to switch them around, making it impossible to add another local administrator account.
 
+<img width="647" height="487" alt="image" src="https://github.com/user-attachments/assets/c134a840-c3bc-42e9-9303-718b94d507eb" />
+
+* Screenshot of DiskPart on my Windows Server VM. This is HUGE for me, because I have my disk and volumes visible on my server, meaning I can try to add another local administrator account to my Server VM and potentially remove the first local admin account.
+
+## Exploiting on Server VM
+> [!NOTE]
+> Worth noting that this exploit will only work is you have physical access to the machine, which may include you needing to bring your own keyboard, mouse, and/or monitor.
+
+<img width="434" height="210" alt="image" src="https://github.com/user-attachments/assets/3dc16421-a222-4a34-a986-46415f176d45" />
+
+* Double checking to see if I can actually see the contents of my C: drive by checking out the Users folder. Seeing the Administrator folder tells me that I'm ready to begin my exploit.
+
+<img width="370" height="128" alt="image" src="https://github.com/user-attachments/assets/88eb9607-5f9c-46f9-913c-cf9cc7801a7b" />
+
+* Making a copy of Utilman.exe just in case I lose the original during exploit. I'm doing this in an attempt to hide my tracks after completing the exploit.
+
+<img width="455" height="85" alt="image" src="https://github.com/user-attachments/assets/8ba91280-eb61-462a-a142-f534e61ba7f1" />
+
+* Renaming CMD and Utilman.exe to swap Utilman with CMD. Once I do this, I reboot the Server VM so I can get to the lock screen.
+
+<img width="1280" height="801" alt="image" src="https://github.com/user-attachments/assets/83ae59ff-d143-469a-90a3-7f958ab66abe" />
+
+* After getting to the lock screen, trying to access the accessibility menu opens CMD, which was the beginning of the exploit I wanted to use.
+
+<img width="638" height="184" alt="image" src="https://github.com/user-attachments/assets/f058ed84-b186-4d34-b26b-899cacba5465" />
+
+* Output of "net user", which lists the users that have accessed this machine. Knowing that this command works, I can add my new local admin account.
+
+<img width="958" height="128" alt="image" src="https://github.com/user-attachments/assets/12a47bcd-9059-43da-9b43-a434d8bd767e" />
+
+* This is funny, when I was adding the new user, the only error I got was that my password "badpassord123" doesn't meet the password policy requirements.
+
+<img width="442" height="94" alt="image" src="https://github.com/user-attachments/assets/8233adab-5667-4270-9b38-50517d18d9a8" />
+
+* There we go. Now we just have to elevate the privileges of this new account so it can be an administrator.
+
+<img width="534" height="90" alt="image" src="https://github.com/user-attachments/assets/018e5664-d4e1-4948-8c8e-b309eb149110" />
+
+* And with that, we should have a new local admin account on my Server VM without needing to know the password for any of the accounts that were on this VM.
+
+<img width="269" height="59" alt="image" src="https://github.com/user-attachments/assets/0a06449a-e531-400c-a841-a1bb63a60e70" />
+
+* Output of "whoami" once I logged in. I didn't have to specify that I was logging into a local account on my machine, so I wonder if I made an admin account on my Active Directory.
+
+<img width="749" height="505" alt="image" src="https://github.com/user-attachments/assets/93f469d6-e2ef-4504-b2e3-e22aadf6ddec" />
+
+* Yep, that's what I did. I made a new Domain User called EVILADMIN that can access and manage the AD server. Cool.
+
+<img width="412" height="224" alt="image" src="https://github.com/user-attachments/assets/4f2582b9-cc62-49cb-8b11-92d44f77876f" />
+
+* Made my new account a Domain Admin, to show that I had the privileges to do so.
+
+<img width="783" height="237" alt="image" src="https://github.com/user-attachments/assets/8010f629-2575-45d2-8456-5648ecf3247b" />
+
+* Since I'm signed in, I can mess around with the files I screwed with in the recovery environment. Now I can clean up after myself and just chill in the Server VM with my own user account.
+
+<img width="463" height="379" alt="image" src="https://github.com/user-attachments/assets/a8903c9a-f0ed-45fd-8bbf-1ed70a5e044e" />
+
+* Bonus screenshot of a UAC prompt, confirming that I have admin privileges by not requiring a password.
+
+<img width="479" height="269" alt="image" src="https://github.com/user-attachments/assets/ff61feb6-4cdf-4f85-ad47-8f9fa90fabff" />
+
+* A cool hiccup I found while trying to clean up my attack in the System32 folder. I guess I have more privileges in the recovery environment than I do as a local administrator on the machine.
+
+<img width="449" height="123" alt="image" src="https://github.com/user-attachments/assets/8c0a5dc5-ab7a-4ffe-a3b7-6ec6580d4755" />
+
+* Quick cleanup in the recovery environment. I was able to delete the temp folder I made in the root of my C drive while signed in as the EVILADMIN account, so I didn't have to do it here.
+
+<img width="1278" height="798" alt="image" src="https://github.com/user-attachments/assets/c3821199-92ac-4804-aacd-45aafd6fee55" />
+
+* Final screenshot of my exploit. You can see that my accessibility menu is back and my EVILADMIN is still there.
+
 ## Source
 https://mytekrescue.com/how-to-reset-the-password-on-almost-any-windows-computer/
 * This was the resource I used when I needed to regain access to my own PC when I got locked out. I did need to do a few extra steps and change some of the commands around, which included assigning a letter to my C drive volume and correctly specifying the location of utilman.exe and cmd.exe.
