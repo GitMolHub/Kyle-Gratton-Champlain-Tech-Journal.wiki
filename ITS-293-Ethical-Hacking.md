@@ -87,6 +87,10 @@ Thinking back to how I've broken into my own Windows PC after getting locked out
 
 * Final screenshot of my exploit. You can see that my accessibility menu is back and my EVILADMIN is still there.
 
+<img width="459" height="225" alt="image" src="https://github.com/user-attachments/assets/9076e03f-a5e3-470b-9846-88c64197202c" />
+
+* Another final screenshot showing that because I made a new domain admin, I can access my Windows 10 Workstation VM using the new admin account.
+
 ## Source
 https://mytekrescue.com/how-to-reset-the-password-on-almost-any-windows-computer/
 * This was the resource I used when I needed to regain access to my own PC when I got locked out. I did need to do a few extra steps and change some of the commands around, which included assigning a letter to my C drive volume and correctly specifying the location of utilman.exe and cmd.exe.
@@ -118,7 +122,34 @@ According to the video description, I need access to my GRUB menu. I need to see
     * "ls home" checked the /home directory for any users on the system. This is where I found the "champuser" account.
     * "passwd champuser" is how I changed the password for "champuser" to something I can remember.
     * "sync" syncs cache data to permanent system memory to save the new password we made for "champuser".
-    * "reboot -f" reboots the system, though this command didn't work on my Rocky VM, so I just did a hard reset using the Proxmox power controls.
+    * "reboot -f" reboots the system.
+
+<img width="1281" height="345" alt="image" src="https://github.com/user-attachments/assets/3c6bb694-97d9-4a91-996a-e821a843763f" />
+
+* As shown above, I'm not able to reboot because my Rocky VM wasn't booted with systemd as my init system, making it impossible to reboot. Maybe there's a way to make systemd as my init system while still being able to boot into a bash session.
+
+https://forums.rockylinux.org/t/how-to-recover-root-password/3433/2
+* I found this resource that told me that there was an extra step for linux distros that use SELinux, which includes Rocky Linux.
+
+https://www.baeldung.com/linux/emergency-recovery-init-bin-bash#resetting-the-root-password
+* Also found this recourse that told me how to reboot my system when the reboot command doesn't work.
+
+With these new resources in mind, here's the steps I did to reset the passwords of both root and champuser:
+
+* Go into GRUB and edit the first entry to boot the root device as read-write and add the init=/bin/bash bit at the end of the linux line (like we did before.
+* Use "remount -n -o remont,rw /" to remount the root partition.
+* Run "passwd" to reset the password for both root and champuser.
+* Run "touch /.autorelabel" so that when I reboot the system, SELinux will relabel all of the files on the Rocky VM with the correct SELinux contexts.
+* Run "sync" to sync cache data to permanent system memory to save the new passwords and the .autorelabel files.
+* Run "echo b > /proc/sysrq-trigger" to reboot the VM.
+
+<img width="536" height="156" alt="image" src="https://github.com/user-attachments/assets/585bcdf2-5d87-43dc-b578-cf006d183194" />
+
+* Screenshot of me finally getting into my Rocky VM after resetting the password.
+
+<img width="535" height="159" alt="image" src="https://github.com/user-attachments/assets/30494140-2d1d-43d0-b483-a1295e043275" />
+
+* Screenshot of me getting into my champuser user on my Rocky VM after resetting the password.
 
 ## Sources
 https://www.youtube.com/watch?v=IasV2gigZUc
@@ -130,3 +161,5 @@ https://wiki.archlinux.org/title/Kernel_parameters#Parameter_list
 https://phoenixnap.com/kb/linux-sync
 * Here's where I learned what the "sync" command does.
 
+https://unix.stackexchange.com/a/509801
+* Here's where I learned what the .autorelabel file does.
